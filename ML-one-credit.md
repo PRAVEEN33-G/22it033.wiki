@@ -10,4 +10,7 @@
 ![image](https://github.com/user-attachments/assets/100473a6-a20f-4675-93a4-1f9650eefe20)
 6 git main
 ![image](https://github.com/user-attachments/assets/c396903f-ba08-43e4-ae8b-3c806beaf929)
+7 git push
+![image](https://github.com/user-attachments/assets/481015af-39e4-4785-bb10-f4d7f06da67e)
+
 
