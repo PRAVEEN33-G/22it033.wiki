@@ -8,5 +8,6 @@
 ![image](https://github.com/user-attachments/assets/03d650b8-6638-43c4-832f-e83f0a7aea7b)
 5 git commit
 ![image](https://github.com/user-attachments/assets/100473a6-a20f-4675-93a4-1f9650eefe20)
-
+6 git main
+![image](https://github.com/user-attachments/assets/c396903f-ba08-43e4-ae8b-3c806beaf929)
 
