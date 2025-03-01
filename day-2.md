@@ -1,11 +1,25 @@
 docker version
-![image](https://github.com/user-attachments/assets/4aa4ee12-1273-429c-8dff-e91ce1673d26)
+![image](https://github.com/user-attachments/assets/b2a2f223-d226-42e4-93ac-00662afbd6f9)
 docker image
-![image](https://github.com/user-attachments/assets/9c14f84b-45e9-4330-b6d5-6145635930bf)
+![image](https://github.com/user-attachments/assets/da33cb59-cc0c-475e-a53f-b113d69bb3d6)
 nginx
-![image](https://github.com/user-attachments/assets/01c91021-506a-4dd3-9ca3-9a60638d3d77)
+![image](https://github.com/user-attachments/assets/147a8c16-782a-4873-9d48-3d80e1fa348c)
 pull hello world
-![image](https://github.com/user-attachments/assets/7563c94a-849b-4a51-a701-11a93afb910e)
+![image](https://github.com/user-attachments/assets/1890fea2-ba60-4dd9-a912-959200bfebee)
+docker run 
+![image](https://github.com/user-attachments/assets/08984776-d3be-4953-a3b4-19e207017e1e)
+container ls
+![image](https://github.com/user-attachments/assets/c3e1106e-97b2-4300-9acc-372c9a00c6d7)
+container ps 
+![image](https://github.com/user-attachments/assets/fd4316cc-a8cf-4617-96f8-4d091b7e8af6)
+container ps -a
+![image](https://github.com/user-attachments/assets/64ab33bd-a7ef-476c-a61d-c6a68155ab0f)
+container rm
+![image](https://github.com/user-attachments/assets/b9a15fb0-6913-4f5d-af3a-7eb52c96efc4)
+
+
+
+
 
 
 
