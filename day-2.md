@@ -16,6 +16,13 @@ container ps -a
 ![image](https://github.com/user-attachments/assets/64ab33bd-a7ef-476c-a61d-c6a68155ab0f)
 container rm
 ![image](https://github.com/user-attachments/assets/b9a15fb0-6913-4f5d-af3a-7eb52c96efc4)
+docker getting-started
+![image](https://github.com/user-attachments/assets/761293df-c4c1-4f2c-a504-e4a3bcf837ec)
+docker image ls
+![image](https://github.com/user-attachments/assets/e0715d86-9f9d-4884-80ec-9fad68a58eff)
+docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/69ee83e5-50ba-4874-8396-2865a8d84af5)
+
 
 
 
