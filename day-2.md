@@ -28,6 +28,13 @@ docker ps
 ![image](https://github.com/user-attachments/assets/57132088-5d9c-4392-b892-c8cd92b8a95a)
 docker run -d -p 33:80 docker/getting-started
 ![image](https://github.com/user-attachments/assets/e1dc0364-c5e0-43e9-827d-96612ca11c95)
+docker login
+![image](https://github.com/user-attachments/assets/07740fbc-97b3-4a2c-ae3c-a1be345d6000)
+DOCKER LOGOUT
+![image](https://github.com/user-attachments/assets/e847269b-8ae6-40e6-aa3f-2094bdffbd62)
+
+
+
 
 
 
