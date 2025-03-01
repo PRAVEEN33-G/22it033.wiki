@@ -22,6 +22,13 @@ docker image ls
 ![image](https://github.com/user-attachments/assets/e0715d86-9f9d-4884-80ec-9fad68a58eff)
 docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/69ee83e5-50ba-4874-8396-2865a8d84af5)
+docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/7c19e91e-1154-4a4c-a45a-fc4b997b1dde)
+docker ps
+![image](https://github.com/user-attachments/assets/57132088-5d9c-4392-b892-c8cd92b8a95a)
+docker run -d -p 33:80 docker/getting-started
+![image](https://github.com/user-attachments/assets/e1dc0364-c5e0-43e9-827d-96612ca11c95)
+
 
 
 
