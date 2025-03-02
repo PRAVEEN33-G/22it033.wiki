@@ -32,6 +32,11 @@ docker login
 ![image](https://github.com/user-attachments/assets/07740fbc-97b3-4a2c-ae3c-a1be345d6000)
 DOCKER LOGOUT
 ![image](https://github.com/user-attachments/assets/e847269b-8ae6-40e6-aa3f-2094bdffbd62)
+details
+![image](https://github.com/user-attachments/assets/ff0f86bd-e993-49ae-93ea-a17510a05a8f)
+hello world
+![image](https://github.com/user-attachments/assets/26c47f77-4fe8-4d22-a433-b733afc318fa)
+
 
 
 
